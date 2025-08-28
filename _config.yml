@@ -1,0 +1,16 @@
+# GitHub Pages configuration
+title: "Stock Market Prediction Game"
+description: "A fun interactive game where you predict stock price movements using real market data"
+
+# Theme (optional)
+theme: minima
+
+# Include/exclude files
+include:
+  - index.html
+  - styles.css
+  - script.js
+
+exclude:
+  - README.md
+  - .gitignore
